@@ -1,6 +1,6 @@
 cask "torli-stats" do
-  version "1.14.9"
-  sha256 "2cbbd4d4a9544ec821e50ba3dace8abc608dace76293822edbe7e6f217294f3a"
+  version "1.14.10"
+  sha256 "07df022eb3de9eb6706333641763c3105112b69acd82e669bee683aa57491b63"
 
   url "https://github.com/JamesLi-dev/torli-stats/releases/download/v#{version}/TorliStats-#{version}-macos-arm64.zip"
   name "Torli Stats"
